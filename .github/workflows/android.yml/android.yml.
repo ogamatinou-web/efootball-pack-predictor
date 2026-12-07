@@ -1,5 +1,5 @@
 
-name: android.yml
+name: android.yml.
 
 on:
   workflow_dispatch:
